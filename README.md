@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
-| [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
+| [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Easy | 2026-10-05 |
 
 <!-- datadriven:index:end -->
 
