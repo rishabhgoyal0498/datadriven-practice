@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-10 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-10-10 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-10 |
-| [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Medium | 2026-10-10 |
+| [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-10 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-08 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-10-08 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-10-08 |
