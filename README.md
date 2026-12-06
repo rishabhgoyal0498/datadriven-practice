@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-10-28 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Easy | 2026-10-28 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Hard | 2026-10-27 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Medium | 2026-10-24 |
+| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-10-24 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-10-24 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-10-24 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-10-24 |
