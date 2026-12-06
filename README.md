@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-10-29 |
-| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Easy | 2026-10-29 |
+| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-29 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-29 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-10-29 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-10-28 |
