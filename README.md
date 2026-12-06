@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-10-08 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-10-08 |
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
-| [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Medium | 2026-10-07 |
+| [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-10-07 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-10-06 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
