@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Medium | 2026-10-10 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-10-08 |
 | [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-10-08 |
-| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-10-08 |
+| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-10-08 |
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-10-07 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-10-06 |
