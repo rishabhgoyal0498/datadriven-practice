@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-10-29 |
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Easy | 2026-10-29 |
-| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-10-29 |
+| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-29 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-10-29 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-10-28 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-10-28 |
