@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-10-29 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Medium | 2026-10-28 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-10-28 |
-| [Stock Status](./practice/sql/stock-status) | SQL | Easy | 2026-10-28 |
+| [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-10-24 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-10-24 |
