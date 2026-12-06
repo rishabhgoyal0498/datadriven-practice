@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-10-24 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-10-24 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-10-24 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-10-23 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
