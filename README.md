@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
-| [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-10-16 |
+| [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-12 |
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
