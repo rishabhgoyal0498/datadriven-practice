@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-08 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-10-08 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-10-08 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-10-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-06 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-06 |
