@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-10 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-08 |
-| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-10-08 |
+| [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-10-08 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-10-08 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-10-07 |
