@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-10-28 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-10-28 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
+| [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-10-24 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-10-24 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-24 |
