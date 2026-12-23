@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-10-07 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-06 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-06 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
