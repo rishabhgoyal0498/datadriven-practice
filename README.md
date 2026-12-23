@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-06 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
-| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-05 |
+| [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 
