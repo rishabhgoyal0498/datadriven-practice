@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rishabgoyal0498), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-11-14 |
-| [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-11-14 |
+| [When the Weather Turns](./practice/sql/when-the-weather-turns) | SQL | Hard | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-10-29 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-29 |
